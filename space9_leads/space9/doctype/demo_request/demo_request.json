@@ -1,0 +1,36 @@
+{
+ "actions": [],
+ "autoname": "DR-.#####",
+ "creation": "2026-12-01 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": ["full_name","email","country_code","phone","course_interest","column_break_main","source","status","synced_to_sheet"],
+ "fields": [
+  {"fieldname": "full_name", "fieldtype": "Data", "label": "Full Name", "reqd": 1, "in_list_view": 1},
+  {"fieldname": "email", "fieldtype": "Data", "label": "Email", "options": "Email", "reqd": 1, "unique": 1, "in_list_view": 1},
+  {"fieldname": "country_code", "fieldtype": "Select", "label": "Country Code", "options": "+91\n+1\n+44\n+971\n+61", "default": "+91", "reqd": 1},
+  {"fieldname": "phone", "fieldtype": "Data", "label": "Phone", "reqd": 1, "in_list_view": 1},
+  {"fieldname": "course_interest", "fieldtype": "Select", "label": "Course Interest", "options": "Job Ready Programs\nCloud & DevOps\nAI & Data Science\nCyber Security\nNetworking & Infrastructure\nIT Infrastructure & Support\nSoftware Development\nCRM & Enterprise Platforms\nProject Management\nSoftware Testing\nServiceNow", "reqd": 1, "in_list_view": 1, "in_standard_filter": 1},
+  {"fieldname": "column_break_main", "fieldtype": "Column Break"},
+  {"fieldname": "source", "fieldtype": "Select", "label": "Source", "options": "Home Section\nPopup", "default": "Home Section", "in_standard_filter": 1},
+  {"fieldname": "status", "fieldtype": "Select", "label": "Status", "options": "New\nContacted\nDemo Scheduled\nEnrolled\nNot Interested", "default": "New", "in_list_view": 1, "in_standard_filter": 1},
+  {"fieldname": "synced_to_sheet", "fieldtype": "Check", "label": "Synced To Sheet", "default": "0", "read_only": 1}
+ ],
+ "links": [],
+ "modified": "2026-12-01 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "space9",
+ "name": "Demo Request",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {"role": "System Manager", "read": 1, "write": 1, "create": 1, "delete": 1, "report": 1, "export": 1, "print": 1, "email": 1, "share": 1},
+  {"role": "Sales User", "read": 1, "write": 1, "report": 1, "export": 1}
+ ],
+ "search_fields": "email,phone",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "full_name",
+ "track_changes": 1
+}

@@ -1,7 +1,7 @@
 app_name = "space9_leads"
-app_title = "space9"
-app_publisher = "nikhil"
-app_description = "book a demo"
+app_title = "space9_leads"
+app_publisher = "space9_cloud"
+app_description = "get the leads "
 app_email = "nikhil.fengseinfo@gmail.com"
 app_license = "mit"
 
@@ -15,7 +15,7 @@ app_license = "mit"
 # 	{
 # 		"name": "space9_leads",
 # 		"logo": "/assets/space9_leads/logo.png",
-# 		"title": "space9",
+# 		"title": "space9_leads",
 # 		"route": "/space9_leads",
 # 		"has_permission": "space9_leads.api.permission.has_app_permission",
 # 	}
@@ -279,3 +279,17 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+
+# Space9: push Demo Requests to Google Sheets
+# ------------------------------------------
+doc_events = {
+	"Demo Request": {
+		"on_update": "space9_leads.sheet_sync.on_demo_request_update",
+	}
+}
+
+scheduler_events = {
+	"cron": {
+		"*/15 * * * *": ["space9_leads.sheet_sync.retry_unsynced"],
+	}
+}

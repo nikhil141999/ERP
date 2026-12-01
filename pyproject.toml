@@ -1,14 +1,15 @@
 [project]
 name = "space9_leads"
 authors = [
-    { name = "nikhil", email = "nikhil.fengseinfo@gmail.com"}
+    { name = "space9_cloud", email = "nikhil.fengseinfo@gmail.com"}
 ]
-description = "book a demo"
+description = "get the leads "
 requires-python = ">=3.14"
 readme = "README.md"
 dynamic = ["version"]
 dependencies = [
     # "frappe~=16.0.0" # Installed and managed by bench.
+    "gspread>=6.1,<7",
 ]
 
 [build-system]
